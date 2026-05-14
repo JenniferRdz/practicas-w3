@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 04 - Formulario de Registro</title>
+    <link rel="stylesheet" href="../css/practice.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .form-container {
+            background: var(--card-bg);
+            padding: 3rem;
+            border-radius: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        @media (max-width: 600px) {
+            .form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="practice-container">
+        <a href="../index.html" class="back-link">&larr; Volver al Portal</a>
+        
+        <header>
+            <h1>Práctica 04: Registro de Cuenta</h1>
+            <p>Formulario realista con validaciones y diseño moderno.</p>
+        </header>
+
+        <div class="form-container">
+            <form action="#" onsubmit="alert('¡Registro exitoso!'); return false;">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fname">Nombre</label>
+                        <input type="text" id="fname" required placeholder="Nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="lname">Apellido</label>
+                        <input type="text" id="lname" required placeholder="Apellido">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="usuario@ejemplo.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="pass">Contraseña</label>
+                    <input type="password" id="pass" required minlength="8" placeholder="••••••••">
+                    <p style="font-size: 0.7rem; color: var(--text-muted); margin-top: 0.3rem;">Mínimo 8 caracteres.</p>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" required style="width: auto; margin-right: 0.5rem;">
+                        Acepto los <a href="#" style="color: var(--primary);">términos y condiciones</a>.
+                    </label>
+                </div>
+
+                <button type="submit">Crear Cuenta</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

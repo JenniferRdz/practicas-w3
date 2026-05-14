@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 03 - Layout Real</title>
+    <link rel="stylesheet" href="../css/practice.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            grid-template-rows: auto 1fr;
+            gap: 1.5rem;
+            min-height: 500px;
+        }
+        .sidebar {
+            grid-row: span 2;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 1rem;
+            padding: 1.5rem;
+        }
+        .nav-item {
+            padding: 0.8rem;
+            border-radius: 0.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-muted);
+            cursor: pointer;
+        }
+        .nav-item.active {
+            background: var(--primary);
+            color: white;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        .stat-card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .stat-value {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+        @media (max-width: 768px) {
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="practice-container" style="max-width: 1200px;">
+        <a href="../index.html" class="back-link">&larr; Volver al Portal</a>
+        
+        <header>
+            <h1>Práctica 03: Estructura de Dashboard</h1>
+            <p>Uso combinado de Grid y Flexbox para una aplicación real.</p>
+        </header>
+
+        <div class="dashboard-grid">
+            <aside class="sidebar">
+                <div class="nav-item active">🏠 Dashboard</div>
+                <div class="nav-item">📊 Reportes</div>
+                <div class="nav-item">⚙️ Ajustes</div>
+                <div class="nav-item">👤 Perfil</div>
+            </aside>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">Usuarios Totales</p>
+                    <div class="stat-value">12,450</div>
+                </div>
+                <div class="stat-card">
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">Ventas Mensuales</p>
+                    <div class="stat-value">$8,920</div>
+                </div>
+                <div class="stat-card">
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">Tasa de Rebote</p>
+                    <div class="stat-value">12.4%</div>
+                </div>
+            </div>
+
+            <main style="background: var(--card-bg); border-radius: 1rem; padding: 2rem; border: 1px solid rgba(255, 255, 255, 0.1);">
+                <h3>Análisis de Actividad</h3>
+                <p style="color: var(--text-muted); margin-top: 1rem;">Aquí iría la gráfica principal de actividad. Este layout es responsivo: si reduces el tamaño de la ventana, el sidebar desaparecerá para priorizar el contenido principal en móviles.</p>
+                <div style="height: 150px; background: rgba(99, 102, 241, 0.1); border-radius: 0.5rem; margin-top: 2rem; border: 1px dashed var(--primary);"></div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

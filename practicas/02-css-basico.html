@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 02 - Tarjeta de Producto</title>
+    <link rel="stylesheet" href="../css/practice.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .product-card {
+            background: var(--card-bg);
+            border-radius: 1.5rem;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 400px;
+            margin: 2rem auto;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        .product-img {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #6366f1, #c084fc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+        .product-content {
+            padding: 2rem;
+        }
+        .price {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #10b981;
+            margin: 1rem 0;
+        }
+        .features {
+            list-style: none;
+            margin: 1rem 0;
+            padding: 0;
+        }
+        .features li {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .features li::before {
+            content: '✓';
+            color: #10b981;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="practice-container">
+        <a href="../index.html" class="back-link">&larr; Volver al Portal</a>
+        
+        <header>
+            <h1>Práctica 02: Tarjeta de Suscripción</h1>
+            <p>Aplicación de CSS para crear componentes visuales de alto impacto.</p>
+        </header>
+
+        <div class="product-card">
+            <div class="product-img">🚀</div>
+            <div class="product-content">
+                <span class="badge" style="background: rgba(16, 185, 129, 0.2); color: #6ee7b7;">Plan Pro</span>
+                <h3>Premium Membership</h3>
+                <p>Acceso ilimitado a todas nuestras herramientas y recursos exclusivos.</p>
+                <div class="price">$29.99<small style="font-size: 1rem; color: var(--text-muted);">/mes</small></div>
+                <ul class="features">
+                    <li>Soporte 24/7 prioritario</li>
+                    <li>Descargas ilimitadas</li>
+                    <li>Acceso anticipado a betas</li>
+                </ul>
+                <button>Suscribirse Ahora</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
